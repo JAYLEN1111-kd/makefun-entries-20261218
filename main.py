@@ -1,9 +1,9 @@
-# fridge18 midnight leftovers judgement
+# catooo18 counter office vacation
 import os
 TEXT = (
-    "At midnight I open the fridge not for food, "
-    "but to confirm the leftovers are still judging me "
-    "from their exact same positions."
+    "Out of office: my human is on vacation, I am on the counter. "
+    "For emergencies, shake the treat bag and wait "
+    "to be ignored with professional commitment."
 )
 os.makedirs("/output", exist_ok=True)
 open("/output/entry.txt", "w").write(TEXT)
